@@ -1,0 +1,4 @@
+leave_id,employee_id,leave_date,leave_type,approval_status,days
+L0001,E1005,2026-11-12,Casual,APPROVED,1
+L0002,E1010,2026-11-23,Sick,PENDING,1
+L0003,E2001,2026-11-27,Planned,APPROVED,1
