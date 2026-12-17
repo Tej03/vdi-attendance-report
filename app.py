@@ -88,7 +88,12 @@ else:
     period_label = "Month"
 
 periods = sorted(view["period"].dropna().unique())
+if not periods:
+    st.error("No attendance rows are available for this employee and report period.")
+    st.stop()
 selected_period = st.sidebar.selectbox(period_label, periods, index=len(periods) - 1)
+if selected_period is None:
+    selected_period = periods[-1]
 report = view[view["period"] == selected_period].copy()
 employee_label = "All employees" if selected_employee == "All employees" else selected_employee
 
