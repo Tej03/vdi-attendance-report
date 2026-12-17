@@ -1,0 +1,21 @@
+employee_id,employee_name,department,people_manager_name,role
+E2001,Priya Desai,Engineering,,People Manager
+E2002,Rohan Kapoor,Finance,,People Manager
+E2003,Sana Iqbal,Operations,,People Manager
+E2004,Arjun Menon,Product,,People Manager
+E1001,Aarav Mehta,Engineering,Priya Desai,Data Engineer
+E1002,Diya Nair,Engineering,Priya Desai,Data Analyst
+E1003,Kabir Rao,Engineering,Priya Desai,Software Engineer
+E1004,Mira Shah,Engineering,Priya Desai,QA Engineer
+E1005,Neel Iyer,Finance,Rohan Kapoor,Financial Analyst
+E1006,Anika Bose,Finance,Rohan Kapoor,Accountant
+E1007,Dev Malhotra,Finance,Rohan Kapoor,Data Analyst
+E1008,Isha Kulkarni,Finance,Rohan Kapoor,Finance Associate
+E1009,Veer Khanna,Operations,Sana Iqbal,Operations Analyst
+E1010,Tara Srinivasan,Operations,Sana Iqbal,Operations Associate
+E1011,Yash Bhat,Operations,Sana Iqbal,Support Analyst
+E1012,Nisha Thomas,Operations,Sana Iqbal,Process Associate
+E1013,Reyansh Gupta,Product,Arjun Menon,Product Analyst
+E1014,Aditi Rao,Product,Arjun Menon,UX Researcher
+E1015,Kunal Sethi,Product,Arjun Menon,Product Designer
+E1016,Meera Pillai,Product,Arjun Menon,Product Associate
